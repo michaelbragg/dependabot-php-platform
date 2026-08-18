@@ -8,8 +8,8 @@
         }
     ],
     "require-dev": {
-        "captainhook/captainhook": "^5.29",
-        "captainhook/hook-installer": "^1.0",
+        "captainhook/captainhook": "^5.29.2",
+        "captainhook/hook-installer": "^1.0.5",
         "ergebnis/composer-normalize": "^2.52"
     },
     "minimum-stability": "stable",
