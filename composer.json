@@ -24,5 +24,8 @@
             "indent-size": 4,
             "indent-style": "space"
         }
+    },
+    "require": {
+        "php": "~8.4.0"
     }
 }
