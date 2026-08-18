@@ -1,0 +1,28 @@
+{
+    "name": "michaelbragg/dependabot-php-platform",
+    "type": "project",
+    "authors": [
+        {
+            "name": "Michael Bragg",
+            "email": "email@michaelbragg.com"
+        }
+    ],
+    "require-dev": {
+        "captainhook/captainhook": "^5.29",
+        "captainhook/hook-installer": "^1.0",
+        "ergebnis/composer-normalize": "^2.52"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "allow-plugins": {
+            "captainhook/hook-installer": true,
+            "ergebnis/composer-normalize": true
+        }
+    },
+    "extra": {
+        "normalize": {
+            "indent-size": 4,
+            "indent-style": "space"
+        }
+    }
+}

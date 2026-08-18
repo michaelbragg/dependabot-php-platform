@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://json.schemastore.org/dependabot-2.0.json
+
+version: 2
+
+updates:
+
+  # Project Dependencies.
+  - package-ecosystem: "composer"
+    directory: "/"
+    registries: "*"
+    schedule:
+      interval: daily
+      time: "09:09"
+      timezone: "Europe/London"
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 1
+    versioning-strategy: increase
+    commit-message:
+      prefix: "Upgraded"
+      prefix-development: "Upgraded"
